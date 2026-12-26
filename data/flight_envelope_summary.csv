@@ -1,0 +1,11 @@
+case_id,flight_condition,airspeed_ms,aoa_deg,load_factor_g,calibrated_wing_lift_N,max_total_def_mm,cfrp_peak_vm_MPa,wing_xps_peak_vm_MPa,fuselage_xps_peak_vm_MPa,tail_xps_peak_vm_MPa,notes
+FS1,Cruise (+1.0g) [Iter 1],16.5,5.10,1.0,19.40,4.16,11.87,0.028,0.090,0.757,"Full-assembly 6-DOF Inertia Relief baseline; residual force 5.09e-6 N"
+FS2,Max Positive Maneuver (+6.0g) [Iter 1],25.3,14.18,6.0,117.68,23.75,83.67,0.211,0.583,4.180,"CFD k-omega SST pressure mapping; residual force 3.99e-5 N; tail peak is local R=0 socket singularity"
+FS2_iter2,Max Positive Maneuver (+6.0g) [Iter 2 Coupled FSI],25.3,14.64,6.0,120.61,24.06,85.84,0.217,0.595,4.242,"Coupled +0.459 deg effective wing twist (+0.59 deg tip R); +1.3% aeroelastic deflection gain"
+FS3,Asymmetric Maneuver / Roll + Rudder (LC2) [Iter 1],23.0,3.50,1.0,19.61,23.92,22.39,0.068,0.417,3.451,"Differential aileron +11.3 N; asymmetric H-tail (-10/-5 N) + V-tail (-9.33 N)"
+FS3_iter2,Asymmetric Maneuver / Roll + Rudder (LC2) [Iter 2 Coupled FSI],23.0,3.56,1.0,21.00,24.04,22.45,0.068,0.417,3.460,"Coupled +0.057 deg effective twist (+0.50 R / -0.35 L deg tip twist)"
+FS4,Negative Maneuver (-3.0g) [Iter 1],23.0,-8.20,-3.0,-59.84,11.31,44.23,0.113,0.261,0.984,"Inverted pull-down envelope check; residual force 4.59e-5 N"
+FS5_Mode7,Free-Free Modal — 1st Elastic Mode,0.0,0.00,0.0,0.00,3668.1,0.00,0.000,0.000,0.000,"13.63 Hz rear-fuselage/empennage torsion-bending (rigid modes 1-3 near 0 Hz; modes 4-6 at 2.43/3.92/4.77 Hz)"
+FS5_Mode8,Free-Free Modal — 2nd Elastic Mode,0.0,0.00,0.0,0.00,2264.9,0.00,0.000,0.000,0.000,"16.31 Hz symmetric wing 1st bending; well clear of ~157 Hz motor excitation (9397 rpm)"
+FS5_Mode9,Free-Free Modal — 3rd Elastic Mode,0.0,0.00,0.0,0.00,6686.6,0.00,0.000,0.000,0.000,"20.38 Hz higher-order empennage/wing elastic mode"
+FS5_Mode10,Free-Free Modal — 4th Elastic Mode,0.0,0.00,0.0,0.00,2508.9,0.00,0.000,0.000,0.000,"26.23 Hz coupled wing-tail elastic mode"
